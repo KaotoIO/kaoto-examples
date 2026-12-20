@@ -1,6 +1,7 @@
 {
   "recommendations": [
     "redhat.vscode-kaoto",
-    "redhat.vscode-yaml"
+    "redhat.vscode-yaml",
+    "redhat.vscode-xml"
   ]
 }
